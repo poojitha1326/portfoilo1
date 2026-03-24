@@ -1,0 +1,157 @@
+/* Background improvement */
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* About section container */
+.about-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 80px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+.about-container h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+/* Paragraph styling */
+.about-container p {
+  line-height: 1.8;
+  font-size: 23px;
+  margin-bottom: 18px;
+  color: #cbd5e1;
+}
+
+/* Highlight keywords */
+.highlight {
+  color: #c084fc;
+  font-weight: 500;
+}
+
+/* Optional divider */
+.divider {
+  height: 2px;
+  width: 60px;
+  background: #c084fc;
+  margin: 10px auto 25px;
+  border-radius: 10px;
+}
+/* Light Mode */
+.light-mode {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  color: #1e293b;
+}
+
+/* About container in light mode */
+.light-mode .about-container {
+  background: white;
+  color: #1e293b;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.light-mode h1 {
+  color: #0f172a;
+}
+
+/* Paragraph */
+.light-mode p {
+  color: #334155;
+}
+
+/* Highlight text */
+.light-mode .highlight {
+  color: #7c3aed;
+}
+
+/* Divider */
+.light-mode .divider {
+  background: #7c3aed;
+}
+
+/* Buttons */
+.light-mode .button-group button {
+  background: #7c3aed;
+  color: white;
+}
+
+.light-mode .button-group button:hover {
+  background: #6d28d9;
+}
+
+.project-section {
+  margin-top: 40px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+}
+
+.skills-section {
+  margin-top: 30px;
+}
+
+.skill-card {
+  display: inline-block;
+  background: #c084fc;
+  color: white;
+  padding: 15px 14px;
+  margin: 10px;
+  border-radius: 20px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  background: #a855f7;
+  transform: scale(1.1);
+}
+
+.contact-section {
+  margin-top: 30px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  background: #c084fc;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #a855f7;
+}
